@@ -12,7 +12,7 @@ tests:
       regex:
         - "Thermometer Example (.*)"
         - "Temperature device is 0x[0-9|a-z]+, name is [a-z|0-9]+@[a-z|0-9]+"
-        - "Temperature is [0-9|.]+°C"
+        - "Temperature is -?[0-9]+[.][0-9]°C"
     integration_platforms:
       - nrf52840dk/nrf52840   # mcp9700a
       - frdm_k22f             # tcn75a
@@ -41,7 +41,7 @@ tests:
       regex:
         - "Thermometer Example (.*)"
         - "Temperature device is 0x[0-9|a-z]+, name is [a-z|0-9]+@[a-z|0-9]+"
-        - "Temperature is [0-9|.]+°C"
+        - "Temperature is -?[0-9]+[.][0-9]°C"
     integration_platforms:
       - frdm_mcxn947/mcxn947/cpu0 # p3t1755
       - frdm_mcxa153              # p3t1755
@@ -70,4 +70,4 @@ tests:
       regex:
         - "Thermometer Example (.*)"
         - "Temperature device is 0x[0-9|a-z]+, name is max31826"
-        - "Temperature is [0-9|.]+°C"
+        - "Temperature is -?[0-9]+[.][0-9]°C"
