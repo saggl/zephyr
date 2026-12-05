@@ -46,6 +46,21 @@
 #define __INT_LEAST64_TYPE__ __INT64_TYPE__
 #define __UINT_LEAST64_TYPE__ __UINT64_TYPE__
 
+/* Give the 64-bit limits the same types as the typedefs above. */
+#undef __INT64_MAX__
+#undef __UINT64_MAX__
+#undef __INT_FAST64_MAX__
+#undef __UINT_FAST64_MAX__
+#undef __INT_LEAST64_MAX__
+#undef __UINT_LEAST64_MAX__
+
+#define __INT64_MAX__ __LONG_LONG_MAX__
+#define __UINT64_MAX__ (__INT64_MAX__ * 2ULL + 1ULL)
+#define __INT_FAST64_MAX__ __INT64_MAX__
+#define __UINT_FAST64_MAX__ __UINT64_MAX__
+#define __INT_LEAST64_MAX__ __INT64_MAX__
+#define __UINT_LEAST64_MAX__ __UINT64_MAX__
+
 /*
  * The confusion also exists with __INTPTR_TYPE__ which is either an int
  * (even when __INT32_TYPE__ is a long int) or a long int. Let's redefine

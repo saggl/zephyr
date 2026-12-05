@@ -22,7 +22,7 @@ extern "C" {
 #define INT8_MIN    (-INT8_MAX - 1)
 #define INT16_MIN   (-INT16_MAX - 1)
 #define INT32_MIN   (-INT32_MAX - 1)
-#define INT64_MIN   (-INT64_MAX - 1LL)
+#define INT64_MIN   (-INT64_MAX - 1)
 
 #define UINT8_MAX   __UINT8_MAX__
 #define UINT16_MAX  __UINT16_MAX__
@@ -38,7 +38,7 @@ extern "C" {
 #define INT_FAST8_MIN    (-INT_FAST8_MAX - 1)
 #define INT_FAST16_MIN   (-INT_FAST16_MAX - 1)
 #define INT_FAST32_MIN   (-INT_FAST32_MAX - 1)
-#define INT_FAST64_MIN   (-INT_FAST64_MAX - 1LL)
+#define INT_FAST64_MIN   (-INT_FAST64_MAX - 1)
 
 #define UINT_FAST8_MAX    __UINT_FAST8_MAX__
 #define UINT_FAST16_MAX   __UINT_FAST16_MAX__
@@ -53,7 +53,7 @@ extern "C" {
 #define INT_LEAST8_MIN    (-INT_LEAST8_MAX - 1)
 #define INT_LEAST16_MIN   (-INT_LEAST16_MAX - 1)
 #define INT_LEAST32_MIN   (-INT_LEAST32_MAX - 1)
-#define INT_LEAST64_MIN   (-INT_LEAST64_MAX - 1LL)
+#define INT_LEAST64_MIN   (-INT_LEAST64_MAX - 1)
 
 #define UINT_LEAST8_MAX    __UINT_LEAST8_MAX__
 #define UINT_LEAST16_MAX   __UINT_LEAST16_MAX__

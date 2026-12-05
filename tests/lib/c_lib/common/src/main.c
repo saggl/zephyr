@@ -145,6 +145,16 @@ volatile uint32_t unsigned_int = 0xffffff00;
  */
 ZTEST(libc_common, test_stdint)
 {
+	BUILD_ASSERT(SAME_TYPE(INT64_MIN, (int64_t)0));
+	BUILD_ASSERT(SAME_TYPE(INT64_MAX, (int64_t)0));
+	BUILD_ASSERT(SAME_TYPE(UINT64_MAX, (uint64_t)0));
+	BUILD_ASSERT(SAME_TYPE(INT_FAST64_MIN, (int_fast64_t)0));
+	BUILD_ASSERT(SAME_TYPE(INT_FAST64_MAX, (int_fast64_t)0));
+	BUILD_ASSERT(SAME_TYPE(UINT_FAST64_MAX, (uint_fast64_t)0));
+	BUILD_ASSERT(SAME_TYPE(INT_LEAST64_MIN, (int_least64_t)0));
+	BUILD_ASSERT(SAME_TYPE(INT_LEAST64_MAX, (int_least64_t)0));
+	BUILD_ASSERT(SAME_TYPE(UINT_LEAST64_MAX, (uint_least64_t)0));
+
 	zassert_true((unsigned_int + unsigned_byte + 1u == 0U));
 
 #if (UINT8_C(1) == 1)			\
