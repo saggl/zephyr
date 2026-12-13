@@ -1,0 +1,13 @@
+# SPDX-FileCopyrightText: Copyright The Zephyr Project Contributors
+# SPDX-License-Identifier: Apache-2.0
+#
+# Security hardening database fragment for network buffers.
+
+rules:
+  NET_BUF_HARDENING:
+    value: y
+    profiles: [strict]
+    rationale: |
+      Rejects add, push, pull and remove operations that would read or write beyond the buffer
+      even when assertions are disabled. This adds a bounds check to each operation.
+    references: [CWE-125, CWE-787]
